@@ -6,7 +6,7 @@
 		"LogName": "Pilot Penny Trigger Dialogue",
 		"Action": "EditData",
 		"Target": "Characters/Dialogue/Penny",
-		"Priority": "Late",
+		"Priority": "Late + 10",
 		"Entries": {
 			// "AcceptGift_book_item": "Thank you! I'm almost finished with a book right now, but I'll read this one next!$h", // Vanilla line for reference
 			"AcceptGift_book_item": "{{i18n:Si.PilotPenny.AcceptGift_book_item}}#$action AddMail Current {{ModId}}_M1",
