@@ -39,6 +39,24 @@
 			"Value": "Trailer 4 9 1 penny_sleep",
 			"When": {
 				"HasMod |contains=kcspace.StarCrossed": false,
+				"HasMod |contains=Eli0630.HelpPenny": false,
+			},
+		},
+		// Where Penny sleeps - Help Penny by fellownclown (updated by Eli0630)
+		{
+			"Name": "PennyBed",
+			"Value": "Trailer 4 9 1 penny_sleep",
+			"When": {
+				"HasMod |contains=Eli0630.HelpPenny": true,
+				"HasDialogueAnswer:77710": false,
+			},
+		},
+		{
+			"Name": "PennyBed",
+			"Value": "PennysHouse 10 5 1 penny_sleep",
+			"When": {
+				"HasMod |contains=Eli0630.HelpPenny": true,
+				"HasDialogueAnswer:77710": true,
 			},
 		},
 		// Where Penny sleeps - Star Crossed by kcspace
